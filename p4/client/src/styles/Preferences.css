@@ -1,0 +1,134 @@
+/* Container */
+.preferences-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+  padding: 20px;
+  color: #fff;
+}
+
+/* Card */
+.preferences-card {
+  background: #181818;
+  padding: 32px;
+  border-radius: 16px;
+  width: 500px;
+  max-width: 100%;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  border: 1px solid #2c2c2c;
+}
+
+/* Titles */
+.preferences-card h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 700;
+  color: #fff;
+}
+
+.preferences-card h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #ddd;
+}
+
+/* Genre chips */
+.genre-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.genre-item {
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: #2c2c2c;
+  border: 1px solid #444;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  user-select: none;
+  color: #ccc;
+}
+
+.genre-item:hover {
+  background: #3a3a3a;
+}
+
+.genre-item.selected {
+  background: #e50914;
+  color: #fff;
+  border-color: #e50914;
+}
+
+/* Dropdown */
+.preferences-card select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #444;
+  background: #222;
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+  margin-bottom: 20px;
+}
+
+.preferences-card select:focus {
+  border-color: #e50914;
+  box-shadow: 0 0 0 3px rgba(229, 9, 20, 0.3);
+}
+
+/* Textarea */
+.preferences-card textarea {
+  width: 100%;
+  min-height: 80px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #444;
+  background: #222;
+  color: #fff;
+  font-size: 14px;
+  resize: none;
+  outline: none;
+  margin-bottom: 20px;
+}
+
+.preferences-card textarea:focus {
+  border-color: #e50914;
+  box-shadow: 0 0 0 3px rgba(229, 9, 20, 0.3);
+}
+
+/* Submit Button */
+.preferences-card button {
+  width: 100%;
+  padding: 12px;
+  background: #e50914;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.preferences-card button:hover {
+  background: #b20710;
+}
+/* Optional custom toast styles */
+.toast-success {
+  background: #28a745 !important;
+  color: #fff !important;
+}
+.toast-error {
+  background: #e50914 !important;
+  color: #fff !important;
+}
